@@ -3,6 +3,9 @@
   "description": "webattle.js is a simple multiplayer game created with Node.js, HTML5 and related buzzwords.",
   "version": "0.0.1",
   "author": "Tadas Tamosauskas <tadastoo@yahoo.com>",
+  "scripts": {
+    "start": "node server.js"
+  },
   "contributors": [
     { "name": "Saulius Grigaliunas", "email": "saulius@ninja.lt" }
   ],
